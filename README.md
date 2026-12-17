@@ -43,7 +43,3 @@ npx ng deploy
 3. Commits that output as "Auto-generated commit" and **force-pushes it to the `gh-pages` branch** of the `origin` remote.
 
 GitHub Pages then serves `gh-pages` at studio-aj.net, usually within a minute or two. The `main` branch is never deployed directly, and no CI or GitHub Actions workflow is involved. Deploys come only from this machine.
-
-## Known quirks
-
-- Album pages get their image list from router navigation state. Reloading or opening a direct link to `/gallery/<album>` therefore shows an empty page; only navigating from the gallery page works.

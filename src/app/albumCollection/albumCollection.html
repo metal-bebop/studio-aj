@@ -2,8 +2,7 @@
   <div class="album-thumbnails">
     <app-album-thumb
       *ngFor="let album of albums"
-      [title]="album.title"
-      [images]="album.images"
+      [album]="album"
     ></app-album-thumb>
   </div>
 </main>

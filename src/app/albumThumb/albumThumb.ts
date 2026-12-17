@@ -1,7 +1,7 @@
 import { Component, Input } from '@angular/core';
-import { toKebabCase } from '../utils';
 import { RouterModule } from '@angular/router';
 import { CommonModule } from '@angular/common';
+import { Album } from '../albums';
 
 @Component({
   selector: 'app-album-thumb',
@@ -11,12 +11,5 @@ import { CommonModule } from '@angular/common';
   styleUrl: './albumThumb.scss',
 })
 export class AlbumThumbComponent {
-  @Input() title!: string;
-  @Input() images!: { original: string; compressed: string }[];
-
-  protected link: string = '';
-
-  ngOnInit() {
-    this.link = `/gallery/${toKebabCase(this.title)}`;
-  }
+  @Input({ required: true }) album!: Album;
 }

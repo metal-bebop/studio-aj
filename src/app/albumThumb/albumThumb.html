@@ -1,6 +1,5 @@
 <a
-  [routerLink]="link"
-  [state]="{ images: images, title: title }"
+  [routerLink]="['/gallery', album.slug]"
   style="
     display: block;
     text-decoration: none;
@@ -8,5 +7,5 @@
     text-align: center;
   "
 >
-  <h1>{{ title | lowercase }}</h1>
+  <h1>{{ album.title | lowercase }}</h1>
 </a>
