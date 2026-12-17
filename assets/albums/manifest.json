@@ -1,78 +1,4 @@
 {
-  "Pride": [
-    {
-      "original": "13A_00693.jpg",
-      "compressed": "13A_00693.webp"
-    },
-    {
-      "original": "14A_00694.jpg",
-      "compressed": "14A_00694.webp"
-    },
-    {
-      "original": "15A_00695.jpg",
-      "compressed": "15A_00695.webp"
-    },
-    {
-      "original": "16A_00696.jpg",
-      "compressed": "16A_00696.webp"
-    },
-    {
-      "original": "17A_00697.jpg",
-      "compressed": "17A_00697.webp"
-    },
-    {
-      "original": "18A_00698.jpg",
-      "compressed": "18A_00698.webp"
-    },
-    {
-      "original": "19A_00699.jpg",
-      "compressed": "19A_00699.webp"
-    },
-    {
-      "original": "20A_00700.jpg",
-      "compressed": "20A_00700.webp"
-    },
-    {
-      "original": "21A_00701.jpg",
-      "compressed": "21A_00701.webp"
-    },
-    {
-      "original": "22A_00702.jpg",
-      "compressed": "22A_00702.webp"
-    },
-    {
-      "original": "23A_00703.jpg",
-      "compressed": "23A_00703.webp"
-    },
-    {
-      "original": "24A_00704.jpg",
-      "compressed": "24A_00704.webp"
-    },
-    {
-      "original": "_1A_00687.jpg",
-      "compressed": "_1A_00687.webp"
-    },
-    {
-      "original": "_2A_00688.jpg",
-      "compressed": "_2A_00688.webp"
-    },
-    {
-      "original": "_3A_00689.jpg",
-      "compressed": "_3A_00689.webp"
-    },
-    {
-      "original": "_4A_00690.jpg",
-      "compressed": "_4A_00690.webp"
-    },
-    {
-      "original": "_5A_00691.jpg",
-      "compressed": "_5A_00691.webp"
-    },
-    {
-      "original": "_6A_00692.jpg",
-      "compressed": "_6A_00692.webp"
-    }
-  ],
   "a misc film roll": [
     {
       "original": "_10_00970.jpg",
@@ -523,6 +449,224 @@
       "compressed": "DSCF0640.webp"
     }
   ],
+  "pride": [
+    {
+      "original": "13A_00693.jpg",
+      "compressed": "13A_00693.webp"
+    },
+    {
+      "original": "14A_00694.jpg",
+      "compressed": "14A_00694.webp"
+    },
+    {
+      "original": "15A_00695.jpg",
+      "compressed": "15A_00695.webp"
+    },
+    {
+      "original": "16A_00696.jpg",
+      "compressed": "16A_00696.webp"
+    },
+    {
+      "original": "17A_00697.jpg",
+      "compressed": "17A_00697.webp"
+    },
+    {
+      "original": "18A_00698.jpg",
+      "compressed": "18A_00698.webp"
+    },
+    {
+      "original": "19A_00699.jpg",
+      "compressed": "19A_00699.webp"
+    },
+    {
+      "original": "20A_00700.jpg",
+      "compressed": "20A_00700.webp"
+    },
+    {
+      "original": "21A_00701.jpg",
+      "compressed": "21A_00701.webp"
+    },
+    {
+      "original": "22A_00702.jpg",
+      "compressed": "22A_00702.webp"
+    },
+    {
+      "original": "23A_00703.jpg",
+      "compressed": "23A_00703.webp"
+    },
+    {
+      "original": "24A_00704.jpg",
+      "compressed": "24A_00704.webp"
+    },
+    {
+      "original": "_1A_00687.jpg",
+      "compressed": "_1A_00687.webp"
+    },
+    {
+      "original": "_2A_00688.jpg",
+      "compressed": "_2A_00688.webp"
+    },
+    {
+      "original": "_3A_00689.jpg",
+      "compressed": "_3A_00689.webp"
+    },
+    {
+      "original": "_4A_00690.jpg",
+      "compressed": "_4A_00690.webp"
+    },
+    {
+      "original": "_5A_00691.jpg",
+      "compressed": "_5A_00691.webp"
+    },
+    {
+      "original": "_6A_00692.jpg",
+      "compressed": "_6A_00692.webp"
+    }
+  ],
+  "r_forest": [
+    {
+      "original": "DSCF1821.jpg",
+      "compressed": "DSCF1821.webp"
+    },
+    {
+      "original": "DSCF1830.jpg",
+      "compressed": "DSCF1830.webp"
+    },
+    {
+      "original": "DSCF1833.jpg",
+      "compressed": "DSCF1833.webp"
+    },
+    {
+      "original": "DSCF1849.jpg",
+      "compressed": "DSCF1849.webp"
+    },
+    {
+      "original": "DSCF1861.jpg",
+      "compressed": "DSCF1861.webp"
+    },
+    {
+      "original": "DSCF1870.jpg",
+      "compressed": "DSCF1870.webp"
+    }
+  ],
+  "tardree forest": [
+    {
+      "original": "DSCF1922.jpg",
+      "compressed": "DSCF1922.webp"
+    },
+    {
+      "original": "DSCF1926.jpg",
+      "compressed": "DSCF1926.webp"
+    },
+    {
+      "original": "DSCF1930.jpg",
+      "compressed": "DSCF1930.webp"
+    },
+    {
+      "original": "DSCF1931.jpg",
+      "compressed": "DSCF1931.webp"
+    },
+    {
+      "original": "DSCF1935.jpg",
+      "compressed": "DSCF1935.webp"
+    },
+    {
+      "original": "DSCF1938.jpg",
+      "compressed": "DSCF1938.webp"
+    },
+    {
+      "original": "DSCF1941.jpg",
+      "compressed": "DSCF1941.webp"
+    },
+    {
+      "original": "DSCF1948.jpg",
+      "compressed": "DSCF1948.webp"
+    },
+    {
+      "original": "DSCF1967.jpg",
+      "compressed": "DSCF1967.webp"
+    },
+    {
+      "original": "DSCF1970.jpg",
+      "compressed": "DSCF1970.webp"
+    },
+    {
+      "original": "DSCF1971.jpg",
+      "compressed": "DSCF1971.webp"
+    },
+    {
+      "original": "DSCF1973.jpg",
+      "compressed": "DSCF1973.webp"
+    },
+    {
+      "original": "DSCF1975.jpg",
+      "compressed": "DSCF1975.webp"
+    }
+  ],
+  "this cavehill is accursed bruh...": [
+    {
+      "original": "DSCF2008.JPG",
+      "compressed": "DSCF2008.webp"
+    },
+    {
+      "original": "DSCF2022.JPG",
+      "compressed": "DSCF2022.webp"
+    },
+    {
+      "original": "DSCF2037.JPG",
+      "compressed": "DSCF2037.webp"
+    },
+    {
+      "original": "DSCF2048.JPG",
+      "compressed": "DSCF2048.webp"
+    },
+    {
+      "original": "DSCF2054.JPG",
+      "compressed": "DSCF2054.webp"
+    },
+    {
+      "original": "DSCF2066.JPG",
+      "compressed": "DSCF2066.webp"
+    },
+    {
+      "original": "DSCF2093.JPG",
+      "compressed": "DSCF2093.webp"
+    },
+    {
+      "original": "DSCF2094.JPG",
+      "compressed": "DSCF2094.webp"
+    }
+  ],
+  "this cavehill is fogged up bruh!": [
+    {
+      "original": "DSCF2150.jpg",
+      "compressed": "DSCF2150.webp"
+    },
+    {
+      "original": "DSCF2152.jpg",
+      "compressed": "DSCF2152.webp"
+    },
+    {
+      "original": "DSCF2155.jpg",
+      "compressed": "DSCF2155.webp"
+    },
+    {
+      "original": "DSCF2160.jpg",
+      "compressed": "DSCF2160.webp"
+    },
+    {
+      "original": "DSCF2166.jpg",
+      "compressed": "DSCF2166.webp"
+    },
+    {
+      "original": "DSCF2170.jpg",
+      "compressed": "DSCF2170.webp"
+    },
+    {
+      "original": "DSCF2174.jpg",
+      "compressed": "DSCF2174.webp"
+    }
+  ],
   "unsorted": [
     {
       "original": "5.2 fixed (ignore other 5.2! i cant delete it oops).jpg",
@@ -563,6 +707,10 @@
     {
       "original": "DSCF1632.jpg",
       "compressed": "DSCF1632.webp"
+    },
+    {
+      "original": "DSCF2127.jpg",
+      "compressed": "DSCF2127.webp"
     },
     {
       "original": "beach.jpg",
