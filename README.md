@@ -1,59 +1,49 @@
-# StudioAj
+# Studio AJ | Gallery Site
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.3.
+Photo gallery site served at **https://studio-aj.net**. Angular 20 single-page app hosted on GitHub Pages from the `gh-pages` branch of `github.com/metal-bebop/studio-aj`.
 
-## Development server
+## Image Storage + Compression
 
-To start a local development server, run:
+- `public/assets/albums/<Album Name>/` holds one folder per album, with the photos inside it.
+- `compress-and-gen-manifest.js` makes a smaller `.webp` copy of every photo and writes `public/assets/albums/manifest.json`, which lists every album and its images.
+- The app imports `manifest.json` **at build time** (`src/app/albumCollection/albumCollection.ts`). The gallery page shows one link per album, using the folder name in lowercase. The album page shows a masonry grid of the compressed `.webp` copies. Clicking one opens the full-size original in a GLightbox lightbox.
 
-```bash
-ng serve
+## Adding Images
+
+1. Make a folder for the album. The folder name is shown on the site in lowercase, and the URL uses its kebab-case form. Albums are listed in the order the filesystem returns them, which is roughly alphabetical.
+2. **Copy** photos into it. Supported types: `.jpg`, `.jpeg`, `.png`, `.gif`, `.webp`, `.svg`.
+3. Run the script (`npm start` does this automatically)
+4. Check the result at http://localhost:4200
+5. Deploy (see below).
+
+Removing a photo or an album works the same way: delete it from the album folder, then re-run the script. You also need to delete the matching file or folder under `compressed/` by hand, because the script never cleans that folder up.
+
+## Deployment
+
+Deployment uses [`angular-cli-ghpages`](https://github.com/angular-schule/angular-cli-ghpages). It is configured as the `deploy` target in `angular.json`:
+
+```json
+"deploy": {
+  "builder": "angular-cli-ghpages:deploy",
+  "options": { "cname": "studio-aj.net" }
+}
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+To deploy:
 
 ```bash
-ng generate component component-name
+node compress-and-gen-manifest.js   # make sure manifest/compressed images are current
+npx ng deploy
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+`ng deploy` does the following:
 
-```bash
-ng generate --help
-```
+1. Runs a production `ng build`. This copies everything in `public/` (all the photos) into `dist/studio-aj/browser`.
+2. Adds `CNAME` (containing `studio-aj.net`), `.nojekyll` and a `404.html` copy of `index.html`.
+3. Commits that output as "Auto-generated commit" and **force-pushes it to the `gh-pages` branch** of the `origin` remote.
 
-## Building
+GitHub Pages then serves `gh-pages` at studio-aj.net, usually within a minute or two. The `main` branch is never deployed directly, and no CI or GitHub Actions workflow is involved. Deploys come only from this machine.
 
-To build the project run:
+## Known quirks
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- Album pages get their image list from router navigation state. Reloading or opening a direct link to `/gallery/<album>` therefore shows an empty page; only navigating from the gallery page works.
